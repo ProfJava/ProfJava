@@ -66,3 +66,5 @@ mindset:   Spec-first · Secure-by-default · i18n-ready
 ⭐️ From [Saad Fadaly](https://github.com/ProfJava)
 
 </div>
+
+<!-- profile overview -->
